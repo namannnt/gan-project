@@ -1,0 +1,101 @@
+Age (years),Gender,Height (cm),Weight (kg),Systolic BP (mmHg),Diastolic BP (mmHg),Cholesterol,Glucose Level,Smoker,Alcohol,Physically Active,Diagnosis
+59,Female,164.9,74.2,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+48,Male,174.7,80.5,120,80,Normal,Normal,No,No,No,Cardiovascular Disease
+65,Male,168.9,70.2,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+50,Female,164.2,81.7,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+63,Male,170.0,67.8,160,100,Normal,Normal,No,No,Yes,Cardiovascular Disease
+63,Female,161.6,65.4,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+56,Female,159.3,75.8,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+58,Female,170.4,123.0,160,90,Well Above Normal,Well Above Normal,No,No,No,Cardiovascular Disease
+54,Female,165.4,86.4,120,80,Well Above Normal,Normal,No,Yes,Yes,Cardiovascular Disease
+51,Female,165.7,75.1,100,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+64,Female,156.3,59.9,120,80,Normal,Normal,No,No,No,Cardiovascular Disease
+64,Male,176.6,95.2,130,90,Well Above Normal,Above Normal,No,No,Yes,No Disease
+44,Female,164.3,74.7,137,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+54,Female,162.4,52.6,120,80,Normal,Normal,No,No,Yes,No Disease
+42,Male,170.9,78.4,110,70,Normal,Normal,No,No,Yes,No Disease
+42,Female,175.7,90.8,130,80,Normal,Normal,No,No,No,No Disease
+48,Male,160.3,53.0,100,100,Normal,Normal,No,No,Yes,Cardiovascular Disease
+58,Male,176.1,99.4,178,100,Normal,Normal,No,No,No,Cardiovascular Disease
+45,Male,167.7,75.5,130,90,Normal,Above Normal,No,No,Yes,No Disease
+59,Female,169.6,72.4,120,80,Above Normal,Normal,Yes,No,No,Cardiovascular Disease
+63,Female,163.1,73.7,110,70,Above Normal,Normal,No,No,Yes,No Disease
+50,Female,152.9,81.0,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+58,Female,167.4,72.6,140,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+52,Male,177.8,81.3,120,80,Above Normal,Normal,No,No,No,Cardiovascular Disease
+41,Female,150.8,78.6,130,90,Above Normal,Normal,No,No,Yes,No Disease
+62,Male,167.3,70.5,130,90,Normal,Normal,No,No,Yes,No Disease
+61,Female,151.6,71.5,150,90,Above Normal,Normal,No,No,No,Cardiovascular Disease
+52,Female,163.3,68.6,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+48,Female,159.5,91.8,160,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+63,Male,170.5,77.3,140,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+58,Male,162.2,68.6,140,80,Well Above Normal,Normal,No,No,Yes,Cardiovascular Disease
+59,Female,153.9,65.6,120,80,Well Above Normal,Normal,No,No,Yes,Cardiovascular Disease
+43,Female,172.4,75.4,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+54,Male,176.2,84.2,90,60,Above Normal,Normal,No,No,Yes,Cardiovascular Disease
+49,Female,169.5,75.7,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+63,Male,154.5,45.9,120,80,Above Normal,Above Normal,No,No,Yes,No Disease
+44,Male,166.7,45.7,120,80,Above Normal,Above Normal,No,No,Yes,No Disease
+41,Female,172.0,75.8,100,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+59,Female,159.5,64.8,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+49,Female,171.4,83.1,100,70,Normal,Normal,No,No,Yes,No Disease
+49,Male,165.7,74.1,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+56,Female,158.9,85.4,140,80,Well Above Normal,Normal,No,No,Yes,Cardiovascular Disease
+58,Female,159.5,80.0,160,80,Well Above Normal,Well Above Normal,No,No,Yes,Cardiovascular Disease
+58,Female,165.4,88.6,130,90,Above Normal,Normal,No,No,No,Cardiovascular Disease
+58,Female,160.8,53.7,120,80,Normal,Normal,No,No,Yes,No Disease
+63,Male,169.8,74.8,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+44,Male,176.2,77.7,90,60,Normal,Normal,No,No,Yes,No Disease
+50,Female,157.3,47.8,120,80,Normal,Normal,No,No,Yes,No Disease
+56,Female,149.5,54.9,130,90,Normal,Normal,No,No,No,Cardiovascular Disease
+41,Male,174.2,89.3,120,80,Normal,Normal,No,No,Yes,No Disease
+54,Male,180.2,104.7,140,90,Well Above Normal,Well Above Normal,No,No,Yes,Cardiovascular Disease
+65,Male,170.2,75.1,120,80,Normal,Normal,No,No,No,No Disease
+56,Female,156.6,94.0,120,80,Above Normal,Normal,No,No,Yes,No Disease
+57,Male,161.1,65.8,150,90,Above Normal,Well Above Normal,Yes,Yes,Yes,No Disease
+52,Female,158.7,75.2,110,70,Normal,Normal,No,No,No,No Disease
+56,Female,160.3,90.5,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+65,Female,160.4,74.8,110,70,Normal,Normal,No,No,No,Cardiovascular Disease
+41,Male,184.0,76.4,110,70,Above Normal,Normal,No,No,Yes,No Disease
+44,Male,161.7,61.1,160,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+62,Male,170.4,73.7,150,90,Well Above Normal,Well Above Normal,No,No,Yes,Cardiovascular Disease
+64,Female,162.6,84.4,130,70,Above Normal,Above Normal,Yes,No,Yes,Cardiovascular Disease
+64,Female,151.1,72.8,150,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+46,Male,176.2,79.7,140,90,Above Normal,Normal,Yes,No,Yes,Cardiovascular Disease
+63,Male,168.2,76.4,120,80,Normal,Normal,No,No,No,Cardiovascular Disease
+50,Male,170.2,81.7,130,80,Above Normal,Above Normal,No,No,Yes,Cardiovascular Disease
+51,Male,165.2,68.5,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+45,Female,167.5,78.4,120,80,Normal,Normal,No,No,No,Cardiovascular Disease
+60,Male,162.0,62.1,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+62,Male,171.2,77.1,120,70,Well Above Normal,Well Above Normal,No,No,Yes,Cardiovascular Disease
+62,Male,168.9,81.7,160,100,Well Above Normal,Normal,No,No,No,Cardiovascular Disease
+42,Female,160.1,79.8,110,60,Normal,Normal,No,No,Yes,No Disease
+45,Female,148.9,78.8,140,90,Above Normal,Normal,No,Yes,No,No Disease
+63,Male,167.4,95.4,130,80,Well Above Normal,Above Normal,No,No,Yes,Cardiovascular Disease
+64,Male,160.1,59.1,175,100,Normal,Normal,No,No,Yes,Cardiovascular Disease
+56,Female,169.8,69.2,130,80,Normal,Normal,No,No,No,Cardiovascular Disease
+52,Female,169.5,84.2,120,80,Above Normal,Normal,No,No,No,Cardiovascular Disease
+46,Male,167.6,75.8,130,90,Well Above Normal,Well Above Normal,No,No,Yes,No Disease
+56,Female,162.2,65.3,150,90,Well Above Normal,Well Above Normal,No,No,No,Cardiovascular Disease
+44,Female,163.5,73.5,120,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+47,Female,172.9,75.1,110,70,Normal,Normal,No,No,Yes,No Disease
+48,Male,173.1,53.9,120,80,Normal,Normal,No,No,Yes,No Disease
+59,Female,164.6,79.7,120,80,Normal,Normal,No,No,Yes,No Disease
+59,Female,168.6,79.3,110,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+49,Female,165.3,85.9,110,70,Normal,Normal,No,No,Yes,Cardiovascular Disease
+50,Female,161.2,58.6,120,80,Normal,Normal,No,No,Yes,No Disease
+58,Female,162.3,76.1,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+52,Female,173.1,74.9,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+47,Female,169.7,81.3,150,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+60,Female,160.4,60.7,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+46,Female,162.7,67.1,90,78,Above Normal,Normal,No,No,Yes,No Disease
+63,Male,167.4,74.9,140,90,Well Above Normal,Normal,No,No,No,Cardiovascular Disease
+58,Male,164.9,59.1,120,80,Normal,Normal,No,No,Yes,No Disease
+42,Female,166.4,75.7,120,80,Normal,Normal,No,No,Yes,No Disease
+41,Male,178.0,74.5,150,90,Normal,Well Above Normal,No,No,Yes,Cardiovascular Disease
+41,Female,161.5,86.1,140,110,Above Normal,Normal,No,No,No,Cardiovascular Disease
+56,Female,159.6,76.6,140,90,Normal,Normal,No,No,Yes,Cardiovascular Disease
+48,Female,158.5,76.8,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+55,Female,156.9,77.5,120,80,Normal,Normal,No,No,Yes,Cardiovascular Disease
+54,Female,160.4,124.9,140,90,Above Normal,Normal,No,No,No,Cardiovascular Disease
+63,Male,169.3,98.3,130,70,Normal,Above Normal,No,No,Yes,No Disease

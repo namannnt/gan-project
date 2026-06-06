@@ -1,0 +1,101 @@
+Age (years),Gender,Height (cm),Weight (kg),Systolic BP (mmHg),Diastolic BP (mmHg),Cholesterol,Glucose Level,Smoker,Alcohol,Physically Active
+54,Female,163.6,83.7,146,81,Above Normal,Above Normal,No,No,Yes
+53,Female,165.6,78.7,121,74,Normal,Normal,No,No,Yes
+53,Female,162.9,82.9,146,83,Above Normal,Above Normal,No,No,Yes
+50,Female,161.4,71.5,114,71,Normal,Normal,No,No,Yes
+54,Unknown,175.3,88.4,132,72,Above Normal,Well Above Normal,No,No,Yes
+51,Female,162.3,72.6,113,71,Normal,Normal,No,No,Yes
+54,Female,165.4,75.2,127,79,Normal,Normal,No,No,Yes
+54,Male,171.6,77.6,129,81,Normal,Normal,No,No,Yes
+53,Male,168.1,70.8,127,81,Normal,Normal,No,No,Yes
+54,Female,161.2,76.9,155,89,Normal,Normal,No,No,Yes
+51,Female,162.9,72.0,115,68,Normal,Normal,No,No,Yes
+54,Male,174.0,85.6,131,76,Normal,Above Normal,No,No,Yes
+51,Female,159.6,70.0,128,73,Normal,Normal,No,No,Yes
+55,Male,176.4,80.3,121,74,Normal,Normal,No,No,Yes
+53,Female,167.0,88.2,133,73,Above Normal,Above Normal,No,No,Yes
+54,Female,158.0,73.4,177,100,Above Normal,Normal,No,No,Yes
+55,Female,161.8,78.7,159,92,Above Normal,Above Normal,No,No,Yes
+54,Female,164.3,73.4,127,78,Normal,Normal,No,No,Yes
+53,Female,163.2,71.9,133,82,Normal,Normal,No,No,Yes
+60,Unknown,179.7,79.9,169,93,Normal,Above Normal,No,No,Yes
+51,Female,168.9,83.3,117,69,Normal,Above Normal,No,No,Yes
+52,Female,162.0,70.5,125,76,Normal,Normal,No,No,Yes
+53,Female,164.6,76.3,119,72,Normal,Normal,No,No,Yes
+53,Male,165.8,74.8,118,73,Normal,Normal,No,No,Yes
+50,Female,161.1,96.9,155,77,Well Above Normal,Normal,No,No,No
+53,Male,168.5,74.6,118,74,Normal,Normal,No,No,Yes
+54,Female,160.5,74.1,160,94,Normal,Normal,No,No,Yes
+56,Male,174.9,118.4,178,67,Normal,Normal,No,No,No
+54,Male,170.2,79.5,121,76,Normal,Normal,No,No,Yes
+52,Unknown,160.8,100.6,168,80,Well Above Normal,Normal,No,No,No
+52,Female,162.6,71.3,125,76,Normal,Normal,No,No,Yes
+53,Female,164.6,74.0,122,75,Normal,Normal,No,No,Yes
+55,Female,163.9,73.6,145,88,Normal,Normal,No,No,Yes
+55,Female,164.9,82.0,166,90,Above Normal,Above Normal,No,No,Yes
+53,Female,167.2,78.3,116,70,Normal,Normal,No,No,Yes
+52,Female,164.6,81.1,127,76,Normal,Normal,No,No,Yes
+55,Unknown,177.2,80.6,121,74,Normal,Normal,No,No,Yes
+56,Unknown,186.6,80.3,125,77,Normal,Normal,No,No,Yes
+50,Female,161.4,71.0,110,69,Normal,Normal,No,No,Yes
+54,Female,164.6,73.4,134,78,Normal,Normal,No,No,Yes
+53,Female,161.2,72.4,146,87,Normal,Normal,No,No,Yes
+56,Male,174.9,88.3,134,76,Normal,Above Normal,No,No,Yes
+52,Female,163.0,100.2,154,73,Well Above Normal,Normal,No,No,No
+54,Male,172.3,87.0,131,77,Normal,Above Normal,No,No,Yes
+54,Female,162.2,72.1,139,83,Normal,Normal,No,No,Yes
+52,Female,163.5,72.4,120,75,Normal,Normal,No,No,Yes
+55,Unknown,180.1,80.8,118,74,Normal,Normal,No,No,Yes
+52,Female,163.4,73.9,129,78,Normal,Normal,No,No,Yes
+51,Female,163.8,91.7,139,74,Above Normal,Well Above Normal,No,No,No
+53,Female,164.9,92.6,142,75,Above Normal,Well Above Normal,No,No,No
+52,Female,165.1,80.5,128,76,Normal,Above Normal,No,No,Yes
+53,Male,169.3,92.7,130,67,Above Normal,Well Above Normal,No,No,Yes
+53,Female,161.5,69.4,129,78,Normal,Normal,No,No,Yes
+54,Female,161.0,81.9,168,91,Above Normal,Above Normal,No,No,Yes
+55,Male,171.3,77.2,123,77,Normal,Normal,No,No,Yes
+51,Unknown,164.3,100.3,152,75,Well Above Normal,Normal,No,No,No
+54,Female,161.4,70.6,150,89,Normal,Normal,No,No,Yes
+53,Female,163.9,86.3,123,69,Normal,Above Normal,No,No,Yes
+54,Male,169.1,77.1,121,75,Normal,Normal,No,No,Yes
+58,Unknown,188.8,82.6,127,76,Normal,Above Normal,No,No,Yes
+52,Female,164.5,74.1,120,76,Normal,Normal,No,No,Yes
+52,Female,162.6,71.4,140,86,Normal,Normal,No,No,Yes
+53,Male,172.3,84.4,116,67,Normal,Above Normal,No,No,Yes
+54,Male,172.6,84.4,123,73,Normal,Normal,No,No,Yes
+56,Male,173.7,73.6,138,84,Normal,Normal,No,No,Yes
+55,Female,162.7,80.7,155,89,Above Normal,Above Normal,No,No,Yes
+53,Female,165.0,100.3,146,73,Well Above Normal,Normal,No,No,No
+56,Unknown,183.0,84.7,120,73,Normal,Normal,No,No,Yes
+56,Female,162.7,71.5,159,94,Normal,Normal,No,No,Yes
+51,Female,163.5,84.1,130,75,Above Normal,Above Normal,No,No,Yes
+53,Female,162.7,71.5,134,83,Normal,Normal,No,No,Yes
+52,Female,163.4,73.4,134,81,Normal,Normal,No,No,Yes
+52,Female,163.9,78.9,131,79,Normal,Above Normal,No,No,Yes
+55,Male,168.7,77.4,128,79,Normal,Normal,No,No,Yes
+53,Male,168.8,76.0,122,74,Normal,Normal,No,No,Yes
+52,Female,164.4,73.6,123,75,Normal,Normal,No,No,Yes
+51,Male,168.5,74.1,106,67,Normal,Normal,No,No,Yes
+53,Female,162.3,71.0,129,79,Normal,Normal,No,No,Yes
+54,Female,163.0,72.2,136,84,Normal,Normal,No,No,Yes
+53,Female,164.0,87.3,155,85,Above Normal,Well Above Normal,No,No,Yes
+51,Female,165.7,74.6,105,65,Normal,Normal,No,No,Yes
+52,Female,164.2,75.7,118,73,Normal,Normal,No,No,Yes
+54,Female,162.4,72.0,139,85,Normal,Normal,No,No,Yes
+52,Female,163.4,89.5,137,75,Above Normal,Well Above Normal,No,No,Yes
+53,Unknown,158.6,87.5,187,94,Well Above Normal,Well Above Normal,No,No,Yes
+57,Unknown,182.4,79.9,128,77,Normal,Normal,No,No,Yes
+54,Female,167.2,80.7,124,74,Normal,Above Normal,No,No,Yes
+52,Female,160.0,68.9,125,74,Normal,Normal,No,No,Yes
+53,Female,167.3,77.6,115,70,Normal,Normal,No,No,Yes
+52,Female,164.8,73.9,122,76,Normal,Normal,No,No,Yes
+53,Female,163.0,82.6,143,83,Above Normal,Above Normal,No,No,Yes
+56,Unknown,180.1,90.2,130,71,Above Normal,Well Above Normal,No,No,Yes
+54,Female,163.4,73.0,140,85,Normal,Normal,No,No,Yes
+55,Unknown,178.4,82.9,126,76,Normal,Above Normal,No,No,Yes
+54,Male,171.8,85.2,131,74,Above Normal,Above Normal,No,No,Yes
+50,Unknown,160.7,97.2,140,70,Above Normal,Well Above Normal,No,No,No
+51,Unknown,159.7,113.9,182,72,Normal,Normal,No,No,No
+55,Male,178.1,81.7,135,81,Normal,Above Normal,No,No,Yes
+55,Female,168.1,87.8,149,79,Above Normal,Well Above Normal,No,No,Yes
+55,Female,161.5,73.2,162,93,Normal,Normal,No,No,Yes
